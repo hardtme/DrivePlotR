@@ -158,3 +158,6 @@ Reset axes. Click a button to interact with the plot map. Points you
 select on the companion graphs will also be selected on the map.
 Double-click anywhere within the plotting area of one of the companion
 graphs to reset the companion graphs.
+
+To learn more about DrivePlotR, see the forthcoming article in the *R
+Journal*.
